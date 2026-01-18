@@ -1,0 +1,3 @@
+- Total Sales
+- City-wise Sales
+- Average Order Value
